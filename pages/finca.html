@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMYLVIA - El Entorno y La Cosecha</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body data-page="estateTitle">
+  <header class="site-header">
+    <div class="header-container">
+      <a href="../index.html" class="logo-wrapper">
+        <img src="../images/logo.png" alt="AMYLVIA Logo" class="site-logo" />
+      </a>
+      <nav class="nav-bar">
+        <ul class="nav-links">
+          <li><a href="../index.html" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="./finca.html" class="active" data-i18n="nav.estate">La Finca y Cosecha</a></li>
+          <li><a href="./analiticas.html" data-i18n="nav.analytics">Analíticas</a></li>
+        </ul>
+        <div class="lang-selector-wrapper">
+          <label for="language-select" data-i18n="nav.languageLabel">Idioma:</label>
+          <select id="language-select" class="lang-select" aria-label="Seleccionar idioma">
+            <option value="ca">Català</option>
+            <option value="es">Español</option>
+            <option value="en">English</option>
+            <option value="nl">Nederlands</option>
+            <option value="ar">العربية</option>
+          </select>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="story-sections">
+      <!-- Bloque 1: Texto izquierda, Foto derecha -->
+      <article class="story-row">
+        <div class="story-media">
+          <img src="../images/olivar-1.jpg" alt="El Entorno" data-i18n-alt="estate.envTitle" />
+        </div>
+        <div class="story-body">
+          <h2 data-i18n="estate.envTitle"></h2>
+          <p data-i18n="estate.envText"></p>
+        </div>
+      </article>
+
+      <!-- Bloque 2: Foto izquierda, Texto derecha -->
+      <article class="story-row">
+        <div class="story-media">
+          <img src="../images/La_nostra_cullita.jpeg" alt="La Cosecha de 2026" data-i18n-alt="estate.harvestTitle" />
+        </div>
+        <div class="story-body">
+          <h2 data-i18n="estate.harvestTitle"></h2>
+          <p data-i18n="estate.harvestText"></p>
+        </div>
+      </article>
+
+      <!-- Bloque 3: Texto izquierda, Foto derecha -->
+      <article class="story-row">
+        <div class="story-media">
+          <img src="../images/Les_nostres_olives.jpeg" alt="La Aceituna" data-i18n-alt="estate.oliveTitle" />
+        </div>
+        <div class="story-body">
+          <h2 data-i18n="estate.oliveTitle"></h2>
+          <p data-i18n="estate.oliveText"></p>
+        </div>
+      </article>
+
+      <!-- Bloque 4: Foto izquierda, Texto derecha -->
+      <article class="story-row">
+        <div class="story-media">
+          <img src="../images/El_nostre_oli.jpeg" alt="La Extracción" data-i18n-alt="estate.extractionTitle" />
+        </div>
+        <div class="story-body">
+          <h2 data-i18n="estate.extractionTitle"></h2>
+          <p data-i18n="estate.extractionText"></p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footer.rights"></p>
+  </footer>
+
+  <script src="../app.js"></script>
+</body>
+</html>

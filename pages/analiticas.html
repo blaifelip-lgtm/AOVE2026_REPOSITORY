@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMYLVIA - Resultados Analíticas</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body data-page="analyticsTitle">
+  <header class="site-header">
+    <div class="header-container">
+      <a href="../index.html" class="logo-wrapper">
+        <img src="../images/logo.png" alt="AMYLVIA Logo" class="site-logo" />
+      </a>
+      <nav class="nav-bar">
+        <ul class="nav-links">
+          <li><a href="../index.html" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="./finca.html" data-i18n="nav.estate">La Finca y Cosecha</a></li>
+          <li><a href="./analiticas.html" class="active" data-i18n="nav.analytics">Analíticas</a></li>
+        </ul>
+        <div class="lang-selector-wrapper">
+          <label for="language-select" data-i18n="nav.languageLabel">Idioma:</label>
+          <select id="language-select" class="lang-select" aria-label="Seleccionar idioma">
+            <option value="ca">Català</option>
+            <option value="es">Español</option>
+            <option value="en">English</option>
+            <option value="nl">Nederlands</option>
+            <option value="ar">العربية</option>
+          </select>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="analytics-section">
+      <h1 class="analytics-title" data-i18n="analytics.title"></h1>
+
+      <div class="analytics-sheet">
+        <img src="../images/ensayo_1.jpg" alt="Hoja de ensayo 1" data-i18n-alt="analytics.sheet1Alt" />
+      </div>
+
+      <div class="analytics-sheet">
+        <img src="../images/ensayo_2.jpg" alt="Hoja de ensayo 2" data-i18n-alt="analytics.sheet2Alt" />
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footer.rights"></p>
+  </footer>
+
+  <script src="../app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "homeTitle": "AMYLVIA - Extra Virgin Olive Oil | Limited Edition 2026",
+    "estateTitle": "AMYLVIA - The Estate & 2026 Harvest",
+    "analyticsTitle": "AMYLVIA - Analytical Results"
+  },
+  "nav": {
+    "home": "Home",
+    "estate": "The Estate & Harvest",
+    "analytics": "Analytical Results",
+    "languageLabel": "Language:"
+  },
+  "home": {
+    "bottleAlt": "AMYLVIA Limited Edition 2026 Harvest Bottle",
+    "motto": "Born among almond trees, crafted for the most discerning palate",
+    "story": "The crafting of this limited edition of 500 bottles begins long before the oil extraction process at the mill. Its origin lies in the meticulous care of the olive trees, from the end of winter dormancy to the optimal moment for harvest at the onset of veraison. Yet what makes this edition so special and unique is the confluence of three circumstances that have undoubtedly shaped the character of this oil: an extraordinarily rainy spring, a summer of record-breaking temperatures… and a total solar eclipse over the olive grove, which will not be seen again until the year 2180.",
+    "tastingTitle": "TASTING NOTE",
+    "tastingText": "Amylvia is a green, sweet, and complex yet remarkably balanced oil with an olfactory rating of 75% green fruitiness and 50% ripe fruitiness. Upon entry on the palate, the aroma of freshly cut grass is perceived, leaving the sensation of tasting a true freshly squeezed fruit juice. A light-to-medium bitterness note (3.9) at the start and a very pleasant medium spiciness on the palate (4.4) in the retronasal finish. Among its aromatic attributes, the sweet almond so characteristic of the Arbequina variety stands out clearly, alongside tomato leaf, fennel, and banana peel."
+  },
+  "estate": {
+    "envTitle": "THE ENVIRONMENT",
+    "envText": "The olive grove that gives birth to AMYLVIA grows on an old 7-hectare estate of almond and olive trees, located in an area of gentle slopes swept by the Cierzo (Mestral): a dry wind blowing from the Northwest that acts as a natural protector against fungal infections for the crop.",
+    "harvestTitle": "THE 2026 HARVEST",
+    "harvestText": "This year, flowering occurred a week later than usual, during the second week of May, likely due to the abundant spring rains. Fruit set was plentiful and June temperatures remained below 35°C, allowing the fruit to develop well. July was a very hot month, exceeding 40°C for a few hours on some days, but we kept the trees free of stress by daily monitoring the grove's evapotranspiration and supplying sufficient water, while cooling the roots at night so the trees could make the most of the early morning hours to produce their oil. This special edition was harvested on October 28 at 7:30 in the morning at an ambient temperature of 12°C, at the optimal ripeness of the olive at the start of veraison, achieving a dry fat yield of 10%.",
+    "oliveTitle": "THE OLIVE",
+    "oliveText": "The olives were harvested healthy and free of olive fruit fly (Bactrocera oleae) stings. Nor did they show any superficial bruising from hailstorms that occurred in the area at the end of summer and left this cultivar untouched. The ratio of green olives to violet-colored olives at harvest time was 85%-15%. Once harvested, the olives were transported in less than an hour to the mill in a low-profile trailer to prevent crushing during transit. The extraction process for this batch of olives began at 10:00 AM with the olive temperature below 21°C.",
+    "extractionTitle": "THE EXTRACTION",
+    "extractionText": "The oil extraction process was carried out in a small boutique mill, highly specialized in short oil runs, led by master miller Nuria Alzamora, who has won several notable awards for her oils this year. The malaxation temperature was set at 22°C and the malaxation time at 30 minutes. Separation was performed by natural decanting in a 350L tank for 4 days under a Nitrogen atmosphere to prevent oxidation from air contact, followed by a gentle filtration to obtain a bright oil without stripping away its defining aromatic nuances—just enough to prevent any suspended vegetal matter left after decanting from causing early fermentation, thereby ensuring a product capable of preserving its quality over a long time."
+  },
+  "analytics": {
+    "title": "ANALYTICAL RESULTS",
+    "sheet1Alt": "Analytical results - Sheet 1",
+    "sheet2Alt": "Analytical results - Sheet 2"
+  },
+  "footer": {
+    "rights": "© 2026 AMYLVIA - Limited Edition of 500 Bottles"
+  }
+}

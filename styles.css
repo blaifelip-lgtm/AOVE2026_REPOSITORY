@@ -1,0 +1,415 @@
+:root {
+  --bg-primary: #faf8f3;
+  --bg-secondary: #f1ede1;
+  --bg-card: #ffffff;
+  --text-main: #23281d;
+  --text-muted: #555c4c;
+  --accent-olive: #4a5d23;
+  --accent-gold: #b8963e;
+  --border-subtle: #ded8c8;
+  --shadow-soft: 0 10px 30px rgba(35, 40, 29, 0.08);
+  --max-width: 1180px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  line-height: 1.75;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Cabecera y Navegación */
+.site-header {
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 1.25rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
+}
+
+.header-container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.site-logo {
+  height: 95px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.site-logo:hover {
+  transform: scale(1.02);
+}
+
+.nav-bar {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.25rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.25s, border-color 0.25s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--accent-olive);
+  border-bottom-color: var(--accent-gold);
+}
+
+/* Selector de Idioma */
+.lang-selector-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.lang-select {
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  font-size: 0.9rem;
+  cursor: pointer;
+  outline: none;
+}
+
+.lang-select:focus {
+  border-color: var(--accent-olive);
+}
+
+/* Contenedor Principal */
+.main-content {
+  flex: 1;
+  max-width: var(--max-width);
+  width: 100%;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+/* ================= HOJA 1: HOME ================= */
+.hero-product {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 3rem;
+  align-items: center;
+  margin-bottom: 3.5rem;
+}
+
+.bottle-showcase {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle, #ffffff 0%, var(--bg-secondary) 100%);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: var(--shadow-soft);
+}
+
+.bottle-img {
+  max-height: 540px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.15));
+}
+
+.hero-text-block {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.hero-motto {
+  font-size: 2rem;
+  line-height: 1.25;
+  color: var(--accent-olive);
+  font-weight: normal;
+  border-inline-start: 4px solid var(--accent-gold);
+  padding-inline-start: 1.25rem;
+}
+
+.hero-story {
+  font-size: 1.1rem;
+  text-align: justify;
+  color: var(--text-main);
+}
+
+/* Nota de Cata Enmarcada y Resaltada */
+.tasting-note-box {
+  background-color: var(--bg-card);
+  border: 2px solid var(--accent-gold);
+  border-radius: 12px;
+  padding: 2.25rem 2.5rem;
+  box-shadow: var(--shadow-soft);
+  position: relative;
+  margin-top: 1rem;
+}
+
+.tasting-note-box::before {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(184, 150, 62, 0.35);
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+.tasting-title {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-olive);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.tasting-text {
+  font-size: 1.08rem;
+  text-align: justify;
+  color: var(--text-main);
+}
+
+/* ================= HOJA 2: FINCA Y PROCESO ================= */
+.story-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.story-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+  background-color: var(--bg-card);
+  padding: 2rem;
+  border-radius: 14px;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid var(--border-subtle);
+}
+
+/* Alternancia visual:
+   Filas impares (1 y 3): Texto izquierda, Foto derecha
+   Filas pares (2 y 4): Foto izquierda, Texto derecha */
+.story-row:nth-child(odd) .story-media {
+  order: 2;
+}
+.story-row:nth-child(odd) .story-body {
+  order: 1;
+}
+
+.story-row:nth-child(even) .story-media {
+  order: 1;
+}
+.story-row:nth-child(even) .story-body {
+  order: 2;
+}
+
+.story-media img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+.story-body h2 {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 1.3rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-olive);
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--accent-gold);
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+.story-body p {
+  text-align: justify;
+  font-size: 1.05rem;
+  color: var(--text-main);
+}
+
+/* ================= HOJA 3: ANALÍTICAS ================= */
+.analytics-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.analytics-title {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-olive);
+  text-align: center;
+  border-bottom: 2px solid var(--accent-gold);
+  padding-bottom: 0.75rem;
+}
+
+.analytics-sheet {
+  width: 100%;
+  background-color: var(--bg-card);
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid var(--border-subtle);
+}
+
+.analytics-sheet img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+/* Pie de página */
+.site-footer {
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border-subtle);
+  text-align: center;
+  padding: 1.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* ================= RESPONSIVE: TABLET Y MÓVIL ================= */
+/* Tableta (<= 960px) */
+@media (max-width: 960px) {
+  .site-logo {
+    height: 80px;
+  }
+
+  .hero-product {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .bottle-img {
+    max-height: 440px;
+  }
+
+  .hero-motto {
+    font-size: 1.7rem;
+  }
+
+  .story-row {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+
+  /* En móvil/tablet vertical, mostrar siempre primero la imagen y luego el texto */
+  .story-row:nth-child(odd) .story-media,
+  .story-row:nth-child(even) .story-media {
+    order: 1;
+  }
+  .story-row:nth-child(odd) .story-body,
+  .story-row:nth-child(even) .story-body {
+    order: 2;
+  }
+
+  .story-media img {
+    height: 280px;
+  }
+}
+
+/* Móvil (<= 600px) */
+@media (max-width: 600px) {
+  .site-header {
+    padding: 1rem;
+  }
+
+  .site-logo {
+    height: 68px;
+  }
+
+  .nav-bar {
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .nav-links {
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    font-size: 0.85rem;
+  }
+
+  .main-content {
+    padding: 1.5rem 1rem 3rem;
+  }
+
+  .hero-motto {
+    font-size: 1.45rem;
+  }
+
+  .tasting-note-box {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .story-media img {
+    height: 220px;
+  }
+}

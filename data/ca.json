@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "homeTitle": "AMYLVIA - Oli d'Oliva Verge Extra | Edició Limitada 2026",
+    "estateTitle": "AMYLVIA - L'Entorn i La Collita 2026",
+    "analyticsTitle": "AMYLVIA - Resultats Analítiques"
+  },
+  "nav": {
+    "home": "Inici",
+    "estate": "La Finca i Collita",
+    "analytics": "Resultats Analítiques",
+    "languageLabel": "Idioma:"
+  },
+  "home": {
+    "bottleAlt": "Ampolla AMYLVIA Edició Limitada Collita 2026",
+    "motto": "Nascut entre ametllers, elaborat per al paladar més exigent",
+    "story": "L'elaboració d'aquesta edició limitada de 500 ampolles comença molt abans que el procés d'extracció de l'oli al molí. L'origen rau en la cura exhaustiva de les oliveres, des del final del repòs hivernal fins al moment òptim per a la collita, a l'inici de la fase de verol, però el que fa tan especial i única aquesta edició és la confluència de tres circumstàncies que segurament han influït en el caràcter d'aquest oli: una primavera extraordinàriament abundant en pluja, un estiu amb rècord de temperatures… i un eclipsi total de sol sobre l'oliverar, que no es tornarà a observar fins a l'any 2180.",
+    "tastingTitle": "NOTA DE TAST",
+    "tastingText": "Amylvia és un oli verd, dolç i complex però molt equilibrat amb una valoració olfactiva de fruitat verd del 75% i de fruitat madur del 50%. A l'entrada en boca es percep l'aroma d'herba fresca acabada de tallar que deixa la sensació d'estar prenent un autèntic suc de fruita acabat d'esprémer. Nota d'amargor lleuger mitjà (3,9) a l'inici i picant mitjà molt agradable en boca (4,4) al final retronasal. Com a atributs aromàtics, es distingeix molt bé l'ametlla dolça tan característica de la varietat arbequina, la tomaquera, el fonoll i la pell de plàtan."
+  },
+  "estate": {
+    "envTitle": "L'ENTORN",
+    "envText": "L'oliverar que dona origen a AMYLVIA creix en una antiga finca d'ametllers i oliveres de 7 hectàrees d'extensió, situada en una zona de pendents suaus batuda pel Cerç (Mestral): vent sec que bufa del Nord-oest i que és un protector natural de les infeccions de fongs per al cultiu.",
+    "harvestTitle": "LA COLLITA DE 2026",
+    "harvestText": "Enguany hem tingut la floració una setmana més tard del que és habitual, durant la segona setmana de maig, segurament per les abundants pluges de la primavera. El quallat de la flor ha estat abundant i les temperatures de juny s'han mantingut per sota dels 35°C, per la qual cosa el fruit s'ha desenvolupat bé. El juliol ha estat un mes molt calorós, alguns dies s'han superat durant algunes hores els 40°C, però hem mantingut els arbres sense estrès, controlant diàriament l'evapotranspiració de l'oliverar i aportant suficient aigua, alhora que refrescàvem les arrels a la nit perquè els arbres aprofitessin al màxim les primeres hores del dia per fabricar el seu oli. Aquesta edició especial s'ha recol·lectat el dia 28 d'octubre a les 7:30 del matí amb una temperatura ambiental de 12°C i en el moment òptim de l'oliva a l'inici del verol, i s'ha obtingut un rendiment gras sec del 10%.",
+    "oliveTitle": "L'OLIVA",
+    "oliveText": "L'oliva s'ha recol·lectat sana i lliure de picades de la mosca de l'oliva (Bactrocera Oleae). Tampoc presentava ferides superficials a causa d'episodis de pedra que s'han produït a finals d'estiu a la zona i que no han afectat aquest cultivar. La proporció d'olives verdes i olives amb color violeta en el moment de la collita ha estat del 85%-15%. L'oliva després de collida s'ha transportat en menys d'una hora al molí, en un remolc de perfil baix per evitar l'aixafament de les olives durant el transport. El procés d'extracció d'aquesta partida d'olives s'ha iniciat a les 10 h del matí amb una temperatura de les olives per sota dels 21°C.",
+    "extractionTitle": "L'EXTRACCIÓ",
+    "extractionText": "El procés d'extracció de l'oli s'ha realitzat en un petit molí tipus boutique, molt especialitzat en produccions curtes d'oli, dirigit per la mestra de molí Núria Alzamora, que ha obtingut diversos premis destacables pels seus olis enguany. La temperatura de batut s'ha fixat en 22°C i el temps de batut en 30 minuts. El procés de separació s'ha realitzat per decantació en un dipòsit de 350L durant 4 dies en atmosfera de Nitrogen per evitar l'oxidació de l'oli pel contacte amb l'aire i finalment s'ha realitzat un filtratge suau fins a obtenir un oli brillant, però sense privar-lo dels matisos aromàtics que el caracteritzen, just per evitar que la matèria vegetal que podia quedar en suspensió després de la decantació pugui produir fermentacions primerenques i d'aquesta manera garantir un producte que pugui mantenir la seva qualitat durant molt de temps."
+  },
+  "analytics": {
+    "title": "RESULTATS ANALÍTIQUES",
+    "sheet1Alt": "Resultats analítics - Full 1",
+    "sheet2Alt": "Resultats analítics - Full 2"
+  },
+  "footer": {
+    "rights": "© 2026 AMYLVIA - Edició Limitada de 500 Ampolles"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "homeTitle": "AMYLVIA - Extra Vierge Olijfolie | Gelimiteerde Editie 2026",
+    "estateTitle": "AMYLVIA - De Omgeving & Oogst 2026",
+    "analyticsTitle": "AMYLVIA - Analyseresultaten"
+  },
+  "nav": {
+    "home": "Home",
+    "estate": "Het Landgoed & Oogst",
+    "analytics": "Analyseresultaten",
+    "languageLabel": "Taal:"
+  },
+  "home": {
+    "bottleAlt": "AMYLVIA Gelimiteerde Editie Oogst 2026 Fles",
+    "motto": "Geboren tussen amandelbomen, vervaardigd voor de meest veeleisende fijnproever",
+    "story": "De productie van deze gelimiteerde editie van 500 flessen begint al lang vóór het extractieproces van de olie in de oliemolen. De oorsprong ligt in de zorgvuldige verzorging van de olijfbomen, vanaf het einde van de winterrust tot het optimale oogstmoment aan het begin van de verkleuring (veraison). Wat deze editie echter zo bijzonder en uniek maakt, is de samenloop van drie omstandigheden die ongetwijfeld het karakter van deze olie hebben beïnvloed: een buitengewoon regenachtige lente, een zomer met recordtemperaturen… en een totale zonsverduistering boven de olijfgaard, die pas in het jaar 2180 weer te zien zal zijn.",
+    "tastingTitle": "PROEFNOTITIE",
+    "tastingText": "Amylvia is een groene, zoete en complexe maar zeer evenwichtige olie met een geurwaardering van 75% groen fruitig en 50% rijp fruitig. Bij binnenkomst in de mond wordt het aroma van vers gemaaid gras waargenomen, wat het gevoel geeft een echt versgeperst vruchtensap te proeven. Een licht tot medium bittertje (3,9) bij de aanzet en een zeer aangename medium kruidigheid in de mond (4,4) in de retronasale afdronk. Als aromatische kenmerken zijn de zoete amandel, zo typerend voor de Arbequina-variëteit, tomatenblad, venkel en bananenschil duidelijk te onderscheiden."
+  },
+  "estate": {
+    "envTitle": "DE OMGEVING",
+    "envText": "De olijfgaard waaruit AMYLVIA voortkomt, groeit op een oud landgoed van 7 hectare met amandel- en olijfbomen, gelegen in een gebied met glooiende hellingen waar de Cierzo (Mestral) waait: een droge noordwestenwind die een natuurlijke beschermer is tegen schimmelinfecties voor het gewas.",
+    "harvestTitle": "DE OOGST VAN 2026",
+    "harvestText": "Dit jaar vond de bloei een week later plaats dan gebruikelijk, tijdens de tweede week van mei, waarschijnlijk door de overvloedige lenteregens. De vruchtzetting was rijkelijk en de temperaturen in juni bleven onder de 35°C, waardoor de vrucht zich goed heeft ontwikkeld. Juli was een zeer hete maand, waarbij op sommige dagen gedurende enkele uren de 40°C werd overschreden, maar we hebben de bomen vrij van stress gehouden door dagelijks de evapotranspiratie van de olijfgaard te controleren en voldoende water te geven, terwijl we 's nachts de wortels verkoelden zodat de bomen de vroege ochtenduren optimaal konden benutten om hun olie aan te maken. Deze speciale editie werd geoogst op 28 oktober om 7:30 uur 's ochtends bij een omgevingstemperatuur van 12°C, op het optimale rijpingsmoment aan het begin van de verkleuring, met een droog vetrendement van 10%.",
+    "oliveTitle": "DE OLIJF",
+    "oliveText": "De olijven zijn gezond geoogst en vrij van steken van de olijfvlieg (Bactrocera oleae). Ze vertoonden ook geen oppervlakkige beschadigingen door hagelbuien die aan het einde van de zomer in de regio voorkwamen en dit perceel ongemoeid lieten. De verhouding tussen groene olijven en violetkleurige olijven op het moment van de oogst was 85%-15%. Na de oogst werden de olijven binnen een uur naar de molen vervoerd in een lage aanhanger om kneuzing tijdens het transport te voorkomen. Het extractieproces van deze partij olijven begon om 10:00 uur 's ochtends bij een olijftemperatuur onder de 21°C.",
+    "extractionTitle": "DE EXTRACTIE",
+    "extractionText": "Het extractieproces van de olie werd uitgevoerd in een kleine boutique-oliemolen, zeer gespecialiseerd in kleinschalige olieproducties, onder leiding van meester-molenaar Nuria Alzamora, die dit jaar verschillende opmerkelijke prijzen heeft gewonnen voor haar oliën. De kneedtemperatuur werd ingesteld op 22°C en de kneedtijd op 30 minuten. De scheiding vond plaats door natuurlijke decantatie in een tank van 350L gedurende 4 dagen onder een stikstofatmosfeer om oxidatie door luchtcontact te voorkomen, gevolgd door een zachte filtratie om een heldere olie te verkrijgen zonder deze te beroven van zijn kenmerkende aromatische nuances—precies genoeg om te voorkomen dat eventueel achtergebleven plantaardig materiaal vroege fermentatie veroorzaakt, waardoor een product wordt gegarandeerd dat zijn kwaliteit langdurig behoudt."
+  },
+  "analytics": {
+    "title": "ANALYSERESULTATEN",
+    "sheet1Alt": "Analyseresultaten - Blad 1",
+    "sheet2Alt": "Analyseresultaten - Blad 2"
+  },
+  "footer": {
+    "rights": "© 2026 AMYLVIA - Gelimiteerde Editie van 500 Flessen"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "homeTitle": "AMYLVIA - Aceite de Oliva Virgen Extra | Edición Limitada 2026",
+    "estateTitle": "AMYLVIA - El Entorno y La Cosecha 2026",
+    "analyticsTitle": "AMYLVIA - Resultados Analíticas"
+  },
+  "nav": {
+    "home": "Inicio",
+    "estate": "La Finca y Cosecha",
+    "analytics": "Resultados Analíticas",
+    "languageLabel": "Idioma:"
+  },
+  "home": {
+    "bottleAlt": "Botella AMYLVIA Edición Limitada Cosecha 2026",
+    "motto": "Nacido entre almendros, elaborado para el paladar más exigente",
+    "story": "La elaboración de esta edición limitada de 500 botellas empieza mucho antes que el proceso de extracción del aceite en la almazara. El origen está en el exhaustivo cuidado de los olivos, desde el fin del descanso invernal, hasta el momento óptimo para la cosecha, al inicio de la fase de envero, pero lo que hace tan especial y único a esta edición, es la confluencia de tres circunstancias que seguramente han influido en el carácter de este aceite: Una primavera extraordinariamente abundante en lluvia, un verano con récord de temperaturas … y un eclipse total del sol sobre el olivar, que no se volverá a observar hasta el año 2180.",
+    "tastingTitle": "NOTA DE CATA",
+    "tastingText": "Amylvia es un aceite verde, dulce y complejo pero muy equilibrado con una valoración olfativa de frutado verde del 75% y de frutado maduro de 50%. En la entrada en boca se percibe el aroma a hierba fresca recién cortada que deja la sensación de estar tomando un auténtico zumo de fruta recién exprimido. Nota de amargor ligero medio (3,9) al inicio y picante medio muy agradable en boca (4,4) en el final retronasal. Como atributos aromáticos, se distingue muy bien la almendra dulce tan característica de la variedad arbequina, la tomatera, el hinojo y la piel de plátano."
+  },
+  "estate": {
+    "envTitle": "EL ENTORNO",
+    "envText": "El olivar que da origen a AMYLVIA crece en una antigua finca de almendros y olivos de 7 hectáreas de extensión, situada en una zona de pendientes suaves batida por el Cierzo (Mestral): viento seco que sopla del Noroeste y que es un protector natural de las infecciones de hongos para el cultivo.",
+    "harvestTitle": "LA COSECHA DE 2026",
+    "harvestText": "Este año hemos tenido la floración una semana más tarde de lo habitual, durante la segunda semana de mayo, seguramente por las abundantes lluvias de la primavera. El cuajado de la flor ha sido abundante y las temperaturas de junio se han mantenido por debajo de los 35°C por lo que el fruto se ha desarrollado bien. Julio ha sido un mes muy caluroso, algunos días se ha superado durante algunas horas los 40°C, pero hemos mantenido a los árboles sin estrés, controlando diariamente la evapotranspiración del olivar y aportando suficiente agua, al tiempo que refrescábamos las raíces por la noche para que los árboles aprovecharan al máximo las primeras horas del día para fabricar su aceite. Esta edición especial se ha recolectado el día 28 de octubre a las 7:30 de la mañana con una temperatura ambiental de 12°C y en el momento óptimo de la aceituna al inicio del envero y se ha obtenido un rendimiento graso seco del 10%.",
+    "oliveTitle": "LA ACEITUNA",
+    "oliveText": "La aceituna se ha recolectado sana y libre de picadas de la mosca del olivo (Bactrocera Oleae). Tampoco presentaba heridas superficiales debido a episodios de granizo que se han producido al final del verano en la zona y que no han afectado a este cultivar. La proporción de aceitunas verdes y aceitunas con color violeta en el momento de la cosecha ha sido del 85%-15%. La aceituna después de cosechada se ha transportado en menos de una hora a la almazara, en un remolque de bajo perfil para evitar aplastamiento de las aceitunas durante el transporte. El proceso de extracción de esta partida de aceitunas se ha iniciado a las 10 h de la mañana con una temperatura de las aceitunas por debajo de los 21°C.",
+    "extractionTitle": "LA EXTRACCIÓN",
+    "extractionText": "El proceso de extracción del aceite se ha realizado en una pequeña almazara tipo boutique, muy especializada en producciones cortas de aceite, dirigida por la maestra de almazara Nuria Alzamora, que ha obtenido varios premios destacables por sus aceites, este año. La temperatura de batido se ha fijado en 22°C y el tiempo de batido en 30 minutos. El proceso de separación se ha realizado por decantación en un depósito de 350L durante 4 días en atmósfera de Nitrógeno para evitar la oxidación del aceite por el contacto con el aire y finalmente se ha realizado un filtrado suave hasta obtener un aceite brillante, pero sin privarle de los matices aromáticos que lo caracterizan, justo para evitar que la materia vegetal que podía quedar en suspensión después de la decantación pueda producir fermentaciones tempranas y de esta forma garantizar un producto que pueda mantener su calidad durante mucho tiempo."
+  },
+  "analytics": {
+    "title": "RESULTADOS ANALÍTICAS",
+    "sheet1Alt": "Resultados analíticos - Hoja 1",
+    "sheet2Alt": "Resultados analíticos - Hoja 2"
+  },
+  "footer": {
+    "rights": "© 2026 AMYLVIA - Edición Limitada de 500 Botellas"
+  }
+}

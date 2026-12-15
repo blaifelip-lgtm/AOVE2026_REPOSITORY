@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMYLVIA - Edición Limitada 2026</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-page="homeTitle">
+  <header class="site-header">
+    <div class="header-container">
+      <a href="./index.html" class="logo-wrapper">
+        <img src="./images/logo.png" alt="AMYLVIA Logo" class="site-logo" />
+      </a>
+      <nav class="nav-bar">
+        <ul class="nav-links">
+          <li><a href="./index.html" class="active" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="./pages/finca.html" data-i18n="nav.estate">La Finca y Cosecha</a></li>
+          <li><a href="./pages/analiticas.html" data-i18n="nav.analytics">Analíticas</a></li>
+        </ul>
+        <div class="lang-selector-wrapper">
+          <label for="language-select" data-i18n="nav.languageLabel">Idioma:</label>
+          <select id="language-select" class="lang-select" aria-label="Seleccionar idioma">
+            <option value="ca">Català</option>
+            <option value="es">Español</option>
+            <option value="en">English</option>
+            <option value="nl">Nederlands</option>
+            <option value="ar">العربية</option>
+          </select>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="hero-product">
+      <div class="bottle-showcase">
+        <img
+          id="bottle-image"
+          src="./images/ampolla_collita_2026_es.png"
+          alt="Botella Amylvia Cosecha 2026"
+          data-i18n-alt="home.bottleAlt"
+          class="bottle-img"
+        />
+      </div>
+
+      <div class="hero-text-block">
+        <h1 class="hero-motto" data-i18n="home.motto"></h1>
+        <p class="hero-story" data-i18n="home.story"></p>
+      </div>
+    </section>
+
+    <section class="tasting-note-box" aria-labelledby="tasting-heading">
+      <h2 id="tasting-heading" class="tasting-title" data-i18n="home.tastingTitle"></h2>
+      <p class="tasting-text" data-i18n="home.tastingText"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footer.rights"></p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
