@@ -3,87 +3,93 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AMYLVIA - El Entorno y La Cosecha</title>
+  <meta name="theme-color" content="#0e0e0e" />
+  <title>AMYLVIA - El Entorno y La Cosecha 2026</title>
+  <link rel="icon" type="image/png" href="../images/web/favicon.png" />
+  <link rel="preload" href="../fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin />
+  <script>document.documentElement.classList.add('i18n-pending');</script>
   <link rel="stylesheet" href="../styles.css" />
+  <script src="../app.js" defer></script>
+  <script src="../parallax.js" defer></script>
 </head>
 <body data-page="estateTitle">
   <header class="site-header">
     <div class="header-container">
       <a href="../index.html" class="logo-wrapper">
-        <img src="../images/logo.png" alt="AMYLVIA Logo" class="site-logo" />
+        <img src="../images/web/logo.webp" width="480" height="296" alt="AMYLVIA" class="site-logo" />
       </a>
       <nav class="nav-bar">
         <ul class="nav-links">
           <li><a href="../index.html" data-i18n="nav.home">Inicio</a></li>
-          <li><a href="./finca.html" class="active" data-i18n="nav.estate">La Finca y Cosecha</a></li>
-          <li><a href="./analiticas.html" data-i18n="nav.analytics">Analíticas</a></li>
+          <li><a href="../pages/finca.html" aria-current="page" data-i18n="nav.estate">La Finca y Cosecha</a></li>
+          <li><a href="../pages/analiticas.html" data-i18n="nav.analytics">Resultados Analíticas</a></li>
         </ul>
-        <div class="lang-selector-wrapper">
-          <label for="language-select" data-i18n="nav.languageLabel">Idioma:</label>
-          <select id="language-select" class="lang-select" aria-label="Seleccionar idioma">
-            <option value="ca">Català</option>
-            <option value="es">Español</option>
-            <option value="en">English</option>
-            <option value="nl">Nederlands</option>
-            <option value="ar">العربية</option>
-          </select>
-        </div>
       </nav>
+      <div class="lang-selector">
+        <label for="language-select" data-i18n="nav.languageLabel">Idioma:</label>
+        <select id="language-select">
+          <option value="ca" lang="ca">Català</option>
+          <option value="es" lang="es" selected>Español</option>
+          <option value="en" lang="en">English</option>
+          <option value="nl" lang="nl">Nederlands</option>
+          <option value="ar" lang="ar">العربية</option>
+        </select>
+      </div>
     </div>
   </header>
 
-  <main class="main-content">
-    <div class="story-sections">
-      <!-- Bloque 1: Texto izquierda, Foto derecha -->
-      <article class="story-row">
-        <div class="story-media">
-          <img src="../images/olivar-1.jpg" alt="El Entorno" data-i18n-alt="estate.envTitle" />
-        </div>
-        <div class="story-body">
-          <h2 data-i18n="estate.envTitle"></h2>
-          <p data-i18n="estate.envText"></p>
-        </div>
-      </article>
+  <main>
+    <section class="page-hero frame" data-parallax>
+      <img class="frame-img" src="../images/web/olivar.webp" width="1600" height="2133" alt="EL ENTORNO" data-i18n-alt="estate.envTitle" fetchpriority="high" />
+      <h1 data-i18n="nav.estate">La Finca y Cosecha</h1>
+    </section>
 
-      <!-- Bloque 2: Foto izquierda, Texto derecha -->
-      <article class="story-row">
-        <div class="story-media">
-          <img src="../images/La_nostra_cullita.jpeg" alt="La Cosecha de 2026" data-i18n-alt="estate.harvestTitle" />
-        </div>
-        <div class="story-body">
-          <h2 data-i18n="estate.harvestTitle"></h2>
-          <p data-i18n="estate.harvestText"></p>
-        </div>
-      </article>
+    <section class="intro">
+      <h2 data-i18n="estate.envTitle">EL ENTORNO</h2>
+      <p data-i18n="estate.envText">El olivar que da origen a AMYLVIA crece en una antigua finca de almendros y olivos de 7 hectáreas de extensión, situada en una zona de pendientes suaves batida por el Cierzo (Mestral): viento seco que sopla del Noroeste y que es un protector natural de las infecciones de hongos para el cultivo.</p>
+    </section>
 
-      <!-- Bloque 3: Texto izquierda, Foto derecha -->
-      <article class="story-row">
-        <div class="story-media">
-          <img src="../images/Les_nostres_olives.jpeg" alt="La Aceituna" data-i18n-alt="estate.oliveTitle" />
-        </div>
-        <div class="story-body">
-          <h2 data-i18n="estate.oliveTitle"></h2>
-          <p data-i18n="estate.oliveText"></p>
-        </div>
-      </article>
+    <section class="chapter">
+      <div class="chapter-media frame" data-parallax>
+        <img class="frame-img" src="../images/web/collita.webp" width="900" height="1600" alt="LA COSECHA DE 2026" data-i18n-alt="estate.harvestTitle" loading="lazy" />
+      </div>
+      <div class="chapter-body" data-parallax>
+        <h2 data-i18n="estate.harvestTitle">LA COSECHA DE 2026</h2>
+        <p data-i18n="estate.harvestText">Este año hemos tenido la floración una semana más tarde de lo habitual, durante la segunda semana de mayo, seguramente por las abundantes lluvias de la primavera. El cuajado de la flor ha sido abundante y las temperaturas de junio se han mantenido por debajo de los 35°C por lo que el fruto se ha desarrollado bien. Julio ha sido un mes muy caluroso, algunos días se ha superado durante algunas horas los 40°C, pero hemos mantenido a los árboles sin estrés, controlando diariamente la evapotranspiración del olivar y aportando suficiente agua, al tiempo que refrescábamos las raíces por la noche para que los árboles aprovecharan al máximo las primeras horas del día para fabricar su aceite. Esta edición especial se ha recolectado el día 28 de octubre a las 7:30 de la mañana con una temperatura ambiental de 12°C y en el momento óptimo de la aceituna al inicio del envero y se ha obtenido un rendimiento graso seco del 10%.</p>
+      </div>
+    </section>
 
-      <!-- Bloque 4: Foto izquierda, Texto derecha -->
-      <article class="story-row">
-        <div class="story-media">
-          <img src="../images/El_nostre_oli.jpeg" alt="La Extracción" data-i18n-alt="estate.extractionTitle" />
-        </div>
-        <div class="story-body">
-          <h2 data-i18n="estate.extractionTitle"></h2>
-          <p data-i18n="estate.extractionText"></p>
-        </div>
-      </article>
-    </div>
+    <section class="chapter chapter-flip">
+      <div class="chapter-media frame" data-parallax>
+        <img class="frame-img" src="../images/web/olives.webp" width="1200" height="1600" alt="LA ACEITUNA" data-i18n-alt="estate.oliveTitle" loading="lazy" />
+      </div>
+      <div class="chapter-body" data-parallax>
+        <h2 data-i18n="estate.oliveTitle">LA ACEITUNA</h2>
+        <p data-i18n="estate.oliveText">La aceituna se ha recolectado sana y libre de picadas de la mosca del olivo (Bactrocera Oleae). Tampoco presentaba heridas superficiales debido a episodios de granizo que se han producido al final del verano en la zona y que no han afectado a este cultivar. La proporción de aceitunas verdes y aceitunas con color violeta en el momento de la cosecha ha sido del 85%-15%. La aceituna después de cosechada se ha transportado en menos de una hora a la almazara, en un remolque de bajo perfil para evitar aplastamiento de las aceitunas durante el transporte. El proceso de extracción de esta partida de aceitunas se ha iniciado a las 10 h de la mañana con una temperatura de las aceitunas por debajo de los 21°C.</p>
+      </div>
+    </section>
+
+    <section class="chapter chapter-dark">
+      <div class="chapter-media frame" data-parallax>
+        <img class="frame-img" src="../images/web/oli.webp" width="900" height="1600" alt="LA EXTRACCIÓN" data-i18n-alt="estate.extractionTitle" loading="lazy" />
+      </div>
+      <div class="chapter-body" data-parallax>
+        <h2 data-i18n="estate.extractionTitle">LA EXTRACCIÓN</h2>
+        <p data-i18n="estate.extractionText">El proceso de extracción del aceite se ha realizado en una pequeña almazara tipo boutique, muy especializada en producciones cortas de aceite, dirigida por la maestra de almazara Nuria Alzamora, que ha obtenido varios premios destacables por sus aceites, este año. La temperatura de batido se ha fijado en 22°C y el tiempo de batido en 30 minutos. El proceso de separación se ha realizado por decantación en un depósito de 350L durante 4 días en atmósfera de Nitrógeno para evitar la oxidación del aceite por el contacto con el aire y finalmente se ha realizado un filtrado suave hasta obtener un aceite brillante, pero sin privarle de los matices aromáticos que lo caracterizan, justo para evitar que la materia vegetal que podía quedar en suspensión después de la decantación pueda producir fermentaciones tempranas y de esta forma garantizar un producto que pueda mantener su calidad durante mucho tiempo.</p>
+      </div>
+    </section>
+
+    <a class="next-page frame" data-parallax href="../pages/analiticas.html">
+      <img class="frame-img" src="../images/web/oli.webp" width="900" height="1600" alt="" loading="lazy" />
+      <span class="next-label">
+        <span data-i18n="nav.analytics">Resultados Analíticas</span>
+        <svg viewBox="0 0 48 24" aria-hidden="true"><path d="M0 12h46M35 1l11 11-11 11" /></svg>
+      </span>
+    </a>
   </main>
 
   <footer class="site-footer">
-    <p data-i18n="footer.rights"></p>
+    <p data-i18n="footer.rights">© 2026 AMYLVIA - Edición Limitada de 500 Botellas</p>
   </footer>
-
-  <script src="../app.js"></script>
 </body>
 </html>

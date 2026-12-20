@@ -3,63 +3,77 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AMYLVIA - Edición Limitada 2026</title>
+  <meta name="theme-color" content="#0e0e0e" />
+  <title>AMYLVIA - Aceite de Oliva Virgen Extra | Edición Limitada 2026</title>
+  <link rel="icon" type="image/png" href="./images/web/favicon.png" />
+  <link rel="preload" href="./fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin />
+  <script>document.documentElement.classList.add('i18n-pending');</script>
   <link rel="stylesheet" href="./styles.css" />
+  <script src="./app.js" defer></script>
+  <script src="./parallax.js" defer></script>
 </head>
 <body data-page="homeTitle">
   <header class="site-header">
     <div class="header-container">
       <a href="./index.html" class="logo-wrapper">
-        <img src="./images/logo.png" alt="AMYLVIA Logo" class="site-logo" />
+        <img src="./images/web/logo.webp" width="480" height="296" alt="AMYLVIA" class="site-logo" />
       </a>
       <nav class="nav-bar">
         <ul class="nav-links">
-          <li><a href="./index.html" class="active" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="./index.html" aria-current="page" data-i18n="nav.home">Inicio</a></li>
           <li><a href="./pages/finca.html" data-i18n="nav.estate">La Finca y Cosecha</a></li>
-          <li><a href="./pages/analiticas.html" data-i18n="nav.analytics">Analíticas</a></li>
+          <li><a href="./pages/analiticas.html" data-i18n="nav.analytics">Resultados Analíticas</a></li>
         </ul>
-        <div class="lang-selector-wrapper">
-          <label for="language-select" data-i18n="nav.languageLabel">Idioma:</label>
-          <select id="language-select" class="lang-select" aria-label="Seleccionar idioma">
-            <option value="ca">Català</option>
-            <option value="es">Español</option>
-            <option value="en">English</option>
-            <option value="nl">Nederlands</option>
-            <option value="ar">العربية</option>
-          </select>
-        </div>
       </nav>
+      <div class="lang-selector">
+        <label for="language-select" data-i18n="nav.languageLabel">Idioma:</label>
+        <select id="language-select">
+          <option value="ca" lang="ca">Català</option>
+          <option value="es" lang="es" selected>Español</option>
+          <option value="en" lang="en">English</option>
+          <option value="nl" lang="nl">Nederlands</option>
+          <option value="ar" lang="ar">العربية</option>
+        </select>
+      </div>
     </div>
   </header>
 
-  <main class="main-content">
-    <section class="hero-product">
-      <div class="bottle-showcase">
-        <img
-          id="bottle-image"
-          src="./images/ampolla_collita_2026_es.png"
-          alt="Botella Amylvia Cosecha 2026"
-          data-i18n-alt="home.bottleAlt"
-          class="bottle-img"
-        />
+  <main>
+    <!-- El eclipse avanza con el scroll: parallax.js escribe --e (0 → 1) -->
+    <section class="eclipse" data-eclipse>
+      <div class="eclipse-stage">
+        <div class="sky" aria-hidden="true">
+          <div class="corona"></div>
+          <div class="sun"></div>
+          <div class="moon"></div>
+        </div>
+        <img class="bottle" src="./images/web/botella_es.webp" width="500" height="1330" alt="Botella AMYLVIA Edición Limitada Cosecha 2026" data-i18n-alt="home.bottleAlt" id="bottle-image" fetchpriority="high" />
       </div>
-
-      <div class="hero-text-block">
-        <h1 class="hero-motto" data-i18n="home.motto"></h1>
-        <p class="hero-story" data-i18n="home.story"></p>
+      <div class="eclipse-text">
+        <h1 class="motto" data-i18n="home.motto">Nacido entre almendros, elaborado para el paladar más exigente</h1>
+        <p class="story" data-i18n="home.story">La elaboración de esta edición limitada de 500 botellas empieza mucho antes que el proceso de extracción del aceite en la almazara. El origen está en el exhaustivo cuidado de los olivos, desde el fin del descanso invernal, hasta el momento óptimo para la cosecha, al inicio de la fase de envero, pero lo que hace tan especial y único a esta edición, es la confluencia de tres circunstancias que seguramente han influido en el carácter de este aceite: Una primavera extraordinariamente abundante en lluvia, un verano con récord de temperaturas … y un eclipse total del sol sobre el olivar, que no se volverá a observar hasta el año 2180.</p>
       </div>
     </section>
 
-    <section class="tasting-note-box" aria-labelledby="tasting-heading">
-      <h2 id="tasting-heading" class="tasting-title" data-i18n="home.tastingTitle"></h2>
-      <p class="tasting-text" data-i18n="home.tastingText"></p>
+    <section class="tasting frame" data-parallax aria-labelledby="tasting-heading">
+      <img class="frame-img" src="./images/web/olives.webp" width="1200" height="1600" alt="" loading="lazy" />
+      <div class="tasting-label">
+        <h2 id="tasting-heading" data-i18n="home.tastingTitle">NOTA DE CATA</h2>
+        <p data-i18n="home.tastingText">Amylvia es un aceite verde, dulce y complejo pero muy equilibrado con una valoración olfativa de frutado verde del 75% y de frutado maduro de 50%. En la entrada en boca se percibe el aroma a hierba fresca recién cortada que deja la sensación de estar tomando un auténtico zumo de fruta recién exprimido. Nota de amargor ligero medio (3,9) al inicio y picante medio muy agradable en boca (4,4) en el final retronasal. Como atributos aromáticos, se distingue muy bien la almendra dulce tan característica de la variedad arbequina, la tomatera, el hinojo y la piel de plátano.</p>
+      </div>
     </section>
+
+    <a class="next-page frame" data-parallax href="./pages/finca.html">
+      <img class="frame-img" src="./images/web/olivar.webp" width="1600" height="2133" alt="" loading="lazy" />
+      <span class="next-label">
+        <span data-i18n="nav.estate">La Finca y Cosecha</span>
+        <svg viewBox="0 0 48 24" aria-hidden="true"><path d="M0 12h46M35 1l11 11-11 11" /></svg>
+      </span>
+    </a>
   </main>
 
   <footer class="site-footer">
-    <p data-i18n="footer.rights"></p>
+    <p data-i18n="footer.rights">© 2026 AMYLVIA - Edición Limitada de 500 Botellas</p>
   </footer>
-
-  <script src="./app.js"></script>
 </body>
 </html>

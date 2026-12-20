@@ -6,9 +6,26 @@ function getBasePath() {
   return window.location.pathname.includes('/pages/') ? '..' : '.';
 }
 
+// localStorage puede estar bloqueado (p. ej. navegación privada)
+function readSavedLanguage() {
+  try {
+    return localStorage.getItem('amylvia_lang');
+  } catch {
+    return null;
+  }
+}
+
+function saveLanguage(lang) {
+  try {
+    localStorage.setItem('amylvia_lang', lang);
+  } catch {
+    // Sin almacenamiento: el idioma solo dura esta página
+  }
+}
+
 // Determina el idioma inicial: 1) selección manual guardada, 2) navegador, 3) inglés
 function detectInitialLanguage() {
-  const savedLang = localStorage.getItem('amylvia_lang');
+  const savedLang = readSavedLanguage();
   if (savedLang && SUPPORTED_LANGS.includes(savedLang)) {
     return savedLang;
   }
@@ -40,30 +57,31 @@ function updateBottleImage(lang, basePath) {
   const bottleImg = document.getElementById('bottle-image');
   if (!bottleImg) return;
 
-  const baseSrc = `${basePath}/images/ampolla_collita_2026_${lang}`;
-  // Prueba .png por defecto; si falla, intenta .jpg y luego .jpeg
+  // Versión optimizada; si falta, usa el PNG original
   bottleImg.onerror = function () {
-    if (this.src.endsWith('.png')) {
-      this.src = `${baseSrc}.jpg`;
-    } else if (this.src.endsWith('.jpg')) {
-      this.src = `${baseSrc}.jpeg`;
-    }
+    this.onerror = null;
+    this.src = `${basePath}/images/ampolla_collita_2026_${lang}.png`;
   };
-  bottleImg.src = `${baseSrc}.png`;
+  bottleImg.src = `${basePath}/images/web/botella_${lang}.webp`;
 }
+
+// Evita que una respuesta lenta sobrescriba una selección posterior
+let lastRequest = 0;
 
 // Carga el JSON del idioma y rellena todos los textos de la página
 async function loadLanguage(lang) {
   const validLang = SUPPORTED_LANGS.includes(lang) ? lang : DEFAULT_LANG;
   const basePath = getBasePath();
+  const request = ++lastRequest;
 
   try {
     const response = await fetch(`${basePath}/data/${validLang}.json`);
     if (!response.ok) throw new Error(`No se pudo cargar ${validLang}.json`);
     const translations = await response.json();
+    if (request !== lastRequest) return;
 
     applyDocumentDirection(validLang);
-    localStorage.setItem('amylvia_lang', validLang);
+    saveLanguage(validLang);
 
     // Sincronizar el desplegable si existe en la página
     const langSelect = document.getElementById('language-select');
@@ -97,10 +115,15 @@ async function loadLanguage(lang) {
 
     // Actualizar imagen de la botella en la hoja principal
     updateBottleImage(validLang, basePath);
+    document.documentElement.classList.remove('i18n-pending');
   } catch (error) {
+    if (request !== lastRequest) return;
     console.error('Error cargando idioma:', error);
     if (validLang !== DEFAULT_LANG) {
       loadLanguage(DEFAULT_LANG);
+    } else {
+      // Sin traducciones: muestra el texto en español incluido en el HTML
+      document.documentElement.classList.remove('i18n-pending');
     }
   }
 }
